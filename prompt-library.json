@@ -1,0 +1,247 @@
+
+{
+  "prompt-builder": {
+    "en": {
+      "Materials": [
+        "concrete",
+        "glass facade",
+        "natural wood",
+        "brushed steel",
+        "exposed brick",
+        "marble",
+        "terracotta",
+        "bamboo"
+      ],
+      "Lighting": [
+        "cinematic lighting",
+        "soft ambient light",
+        "dramatic shadows",
+        "golden hour",
+        "blue hour",
+        "volumetric lighting",
+        "neon lights",
+        "studio lighting"
+      ],
+      "Weather": [
+        "sunny day",
+        "rainy",
+        "dense fog",
+        "snowy",
+        "overcast",
+        "stormy",
+        "dappled sunlight",
+        "misty"
+      ],
+      "Style": [
+        "photorealistic",
+        "hyper-realistic",
+        "cinematic",
+        "concept art",
+        "watercolor painting",
+        "oil painting",
+        "sketch",
+        "anime style",
+        "cyberpunk",
+        "steampunk",
+        "fantasy",
+        "modern architecture",
+        "minimalist",
+        "brutalism",
+        "neoclassical",
+        "indochine style",
+        "deconstructivism",
+        "futuristic",
+        "gothic",
+        "baroque",
+        "art deco",
+        "in the style of Zaha Hadid",
+        "in the style of Tadao Ando",
+        "in the style of Frank Lloyd Wright"
+      ]
+    },
+    "vi": {
+      "Vật liệu": [
+        "bê tông",
+        "mặt dựng kính",
+        "gỗ tự nhiên",
+        "thép xước",
+        "gạch thô",
+        "đá cẩm thạch",
+        "đất nung",
+        "tre"
+      ],
+      "Ánh sáng": [
+        "ánh sáng điện ảnh",
+        "ánh sáng dịu nhẹ",
+        "bóng đổ kịch tính",
+        "giờ vàng",
+        "giờ xanh",
+        "ánh sáng thể tích",
+        "đèn neon",
+        "ánh sáng studio"
+      ],
+      "Thời tiết": [
+        "ngày nắng",
+        "mưa",
+        "sương mù dày đặc",
+        "tuyết rơi",
+        "trời u ám",
+        "bão tố",
+        "nắng lốm đốm",
+        "mờ sương"
+      ],
+      "Phong cách": [
+        "chân thực",
+        "siêu thực",
+        "điện ảnh",
+        "concept art",
+        "tranh màu nước",
+        "tranh sơn dầu",
+        "phác thảo",
+        "phong cách anime",
+        "cyberpunk",
+        "steampunk",
+        "fantasy",
+        "kiến trúc hiện đại",
+        "tối giản",
+        "brutalism",
+        "tân cổ điển",
+        "phong cách đông dương",
+        "giải cấu trúc",
+        "tương lai",
+        "gothic",
+        "baroque",
+        "art deco",
+        "phong cách Zaha Hadid",
+        "phong cách Tadao Ando",
+        "phong cách Frank Lloyd Wright"
+      ]
+    }
+  },
+  "vietnam-inspiration": {
+    "en": {
+      "Residential": [
+        "A modern 5-story terraced townhouse in a bustling Hanoi street, narrow facade with vertical gardens and wooden louvers, motorbikes parked in front, soft morning light, photorealistic.",
+        "A traditional Vietnamese countryside house with a red tile roof, surrounded by a lush garden with banana trees and a fish pond, peaceful afternoon, in the style of a watercolor painting.",
+        "A pair of symmetrical semi-detached villas in the Indochine style, located in a high-end urban area, with yellow ochre walls, green shutters, and shared manicured gardens, golden hour lighting.",
+        "A luxurious, minimalist detached villa on a Da Lat hillside, featuring large glass walls, a flat roof, and an infinity pool overlooking a pine forest, misty morning atmosphere.",
+        "A creative architectural solution for a 'tube house' in Saigon, with a dynamic, sculptural facade designed for natural ventilation and light, bustling street life below, hyper-realistic render.",
+        "A sprawling single-story garden villa in the Mekong Delta, built with natural wood and stone, open-plan living connecting seamlessly to tropical gardens and a winding canal, serene, overcast day.",
+        "A contemporary take on a traditional Vietnamese rural house, with a steep gabled roof but using glass and steel, set amidst vibrant green rice paddies, architectural photography style.",
+        "A modern interpretation of a traditional ethnic stilt house in the mountains of Ha Giang, made of dark wood and glass, perched on a cliff overlooking terraced fields, dramatic sunset.",
+        "A modern compound house inspired by the traditional '3-gian' layout, with three separate blocks connected by glass corridors around a central courtyard with a large frangipani tree, minimalist and serene.",
+        "The interior of a penthouse apartment in Ho Chi Minh City, with a rooftop garden, floor-to-ceiling windows, and a stunning view of the Bitexco Tower and city skyline at night, warm interior lighting."
+      ],
+      "Cultural & Spiritual": [
+        "A traditional Vietnamese family chapel with intricate dark wood carvings, gracefully curved tile roofs, and a stone courtyard, set in a tranquil village, respectful and solemn atmosphere.",
+        "An ancient Buddhist pagoda nestled in a mountain forest, with moss-covered stone walls, multi-tiered roofs, and incense smoke wafting through the air, spiritual and mystical atmosphere.",
+        "The main communal hall (Đình) of a Northern Vietnamese village, with massive ironwood columns, a large courtyard for festivals, and intricate dragon carvings on the roof trusses, bright festive day.",
+        "The serene and symmetrical architecture of a Nguyen Dynasty royal tomb near Hue, with stone mandarins, a lotus pond, and pine trees, reflecting on the water, overcast day, historical mood.",
+        "A minimalist modern Zen monastery, using raw concrete, water features, and bamboo, designed for meditation and tranquility, soft diffused light filtering through openings."
+      ],
+      "Hospitality & Leisure": [
+        "A luxury resort with overwater bungalows on a serene lake in Hoa Binh, surrounded by limestone karsts, glass floors to see the water below, dusk with lanterns lit.",
+        "A cozy, rustic homestay made of wood and bamboo in Sapa, with an outdoor deck overlooking layers of misty mountains and terraced fields, people enjoying coffee in the morning.",
+        "An eco-friendly beachfront resort in Phu Quoc with thatched-roof villas, infinity pools blending into the turquoise sea, and swaying palm trees, bright sunny day, ultra-realistic.",
+        "A boutique hotel in Hoi An Ancient Town, converted from a traditional merchant house, with a central courtyard, yellow walls, and colorful lanterns glowing at night.",
+        "A wellness retreat hidden in a coconut grove in the Mekong Delta, with canals for boat access, open-air yoga pavilions, and structures made from local materials.",
+        "A dramatic hotel built into a clifftop in Ha Giang, with cantilevered rooms offering breathtaking views of the Nho Que River gorge, architectural visualization.",
+        "High-end glamping tents in a national park like Cat Tien, featuring luxurious interiors, private wooden decks, and a connection to the surrounding jungle, night shot with campfire.",
+        "A concept for a modern, minimalist floating hotel in Ha Long Bay, with sleek white structures and large glass windows reflecting the emerald water and limestone karsts.",
+        "An open-air tropical spa complex in a resort, with massage salas surrounded by water gardens, stone pathways, and lush vegetation, creating a sense of ultimate relaxation.",
+        "An eco-lodge deep in the jungle of Phong Nha-Ke Bang, constructed with sustainable materials, raised on stilts, and designed to minimize environmental impact, soft sunlight filtering through the canopy."
+      ],
+      "Landscapes & Urbanism": [
+        "Expansive terraced rice fields during the golden harvest season in Mu Cang Chai, with H'mong ethnic people working, soft afternoon light casting long shadows, wide-angle shot.",
+        "Hoi An's ancient town at night, the Thu Bon river filled with candle-lit paper lanterns, yellow merchant houses reflected in the water, magical and vibrant.",
+        "The famous 'train street' in Hanoi, with a train passing precariously close to houses and cafes, people quickly moving their belongings, dynamic and chaotic scene.",
+        "A traditional wooden junk boat sailing through the emerald waters of Ha Long Bay, surrounded by thousands of limestone karsts and islets shrouded in mist, cinematic aerial shot.",
+        "A bustling floating market in Can Tho at sunrise, with dozens of small boats laden with colorful fruits and vegetables, people trading goods on the water.",
+        "A high-angle, long-exposure shot of a major intersection in Ho Chi Minh City at rush hour, showing a river of light trails from motorbike headlights and taillights.",
+        "The majestic Ban Gioc Waterfall on the border with China, with powerful cascades of water tumbling down multiple tiers into a turquoise pool, lush green surroundings.",
+        "The surreal red and white sand dunes of Mui Ne at sunrise, with sharp, wind-sculpted ridges and long shadows creating a desert-like landscape.",
+        "The entrance to the Hue Imperial City (The Citadel), with the massive flag tower, ancient moat, and imposing gates, historical and grand atmosphere.",
+        "A small sampan boat rowing gently along the Ngo Dong river in Tam Coc, Ninh Binh, passing through vibrant green rice paddies and towering limestone karsts.",
+        "An iconic old apartment building in Saigon or Hanoi, with a weathered facade, countless air conditioning units, and a chaotic yet vibrant display of daily life on the balconies.",
+        "The Quang Phu Cau incense village near Hanoi, with thousands of bright red and pink incense sticks drying in the sun, arranged in massive bouquets, aerial shot showing the patterns.",
+        "The Marble Mountains in Da Nang, a cluster of five limestone and marble hills with hidden caves, grottoes, and Buddhist sanctuaries, looking out towards the sea.",
+        "The clear, shallow waters of Starfish Beach (Bai Sao) in Phu Quoc, with numerous red starfish visible on the white sand beneath the turquoise water.",
+        "The colorful and meticulously landscaped flower gardens of Da Lat, with a huge variety of flowers in bloom, a temperate and romantic atmosphere."
+      ],
+      "Commercial & Public": [
+        "An industrial-style coffee shop in a Saigon alley, featuring exposed brick, steel furniture, lush indoor plants, and specialty coffee equipment, filled with young people.",
+        "A vibrant traditional indoor market like Dong Xuan or Ben Thanh, crowded with people, stalls overflowing with goods, food, and textiles, sensory and energetic.",
+        "A classic Vietnamese street food stall at night, serving pho or banh mi from a small cart, with plastic stools on the sidewalk, illuminated by a single lightbulb, authentic atmosphere.",
+        "A contemporary art gallery in Hanoi, with white walls, polished concrete floors, and track lighting illuminating large, abstract paintings by a Vietnamese artist.",
+        "A new, sustainable university building in Vietnam, featuring a green roof, solar panels, and open-air collaborative spaces, designed by Vo Trong Nghia Architects.",
+        "A multi-level bookstore cafe, with floor-to-ceiling bookshelves, cozy reading nooks, and the warm aroma of coffee, a quiet and intellectual atmosphere.",
+        "The stage of a traditional Vietnamese water puppet theater, with colorful wooden puppets acting out legends on a pool of water, accompanied by live traditional music.",
+        "A high-end fashion boutique in District 1, Ho Chi Minh City, featuring minimalist design, elegant displays of 'Ao Dai' and modern clothing, luxurious ambiance.",
+        "A dynamic co-working space for tech startups, with open-plan layouts, colorful murals, glass-walled meeting rooms, and a relaxed, collaborative energy.",
+        "A stylish rooftop bar in Saigon with a panoramic view of the glittering city skyline at night, infinity pool, modern lounge furniture, and people enjoying cocktails."
+      ]
+    },
+    "vi": {
+      "Nhà ở": [
+        "Một nhà phố liền kề 5 tầng hiện đại trên con phố sầm uất Hà Nội, mặt tiền hẹp với vườn đứng và lam gỗ, xe máy đậu phía trước, ánh sáng buổi sáng dịu nhẹ, chân thực.",
+        "Một ngôi nhà nông thôn Việt Nam truyền thống với mái ngói đỏ, bao quanh là khu vườn tươi tốt với cây chuối và ao cá, buổi chiều yên bình, theo phong cách tranh màu nước.",
+        "Một cặp biệt thự song lập đối xứng theo phong cách Đông Dương, tọa lạc tại một khu đô thị cao cấp, với tường màu vàng thổ, cửa chớp màu xanh lá, và khu vườn chung được cắt tỉa cẩn thận, ánh sáng giờ vàng.",
+        "Một biệt thự đơn lập sang trọng, tối giản trên sườn đồi Đà Lạt, có tường kính lớn, mái bằng và hồ bơi vô cực nhìn ra rừng thông, không khí buổi sáng mờ sương.",
+        "Một giải pháp kiến trúc sáng tạo cho 'nhà ống' ở Sài Gòn, với mặt tiền điêu khắc, năng động được thiết kế để thông gió và lấy sáng tự nhiên, cuộc sống đường phố nhộn nhịp bên dưới, render siêu thực.",
+        "Một biệt thự vườn một tầng rộng lớn ở Đồng bằng sông Cửu Long, được xây dựng bằng gỗ và đá tự nhiên, không gian sống mở kết nối liền mạch với vườn cây nhiệt đới và một con kênh uốn lượn, ngày u ám thanh bình.",
+        "Một cách diễn giải đương đại của ngôi nhà nông thôn Việt Nam truyền thống, với mái dốc cao nhưng sử dụng kính và thép, đặt giữa những cánh đồng lúa xanh mướt, phong cách nhiếp ảnh kiến trúc.",
+        "Một phiên bản hiện đại của nhà sàn dân tộc truyền thống ở vùng núi Hà Giang, làm bằng gỗ tối màu và kính, nằm trên một vách đá nhìn ra những thửa ruộng bậc thang, hoàng hôn đầy kịch tính.",
+        "Một ngôi nhà sân trong hiện đại lấy cảm hứng từ bố cục '3 gian' truyền thống, với ba khối riêng biệt được nối với nhau bằng hành lang kính xung quanh một sân trung tâm có cây hoa sứ lớn, tối giản và thanh tịnh.",
+        "Nội thất của một căn hộ penthouse ở Thành phố Hồ Chí Minh, với vườn trên sân thượng, cửa sổ kính từ sàn đến trần, và tầm nhìn tuyệt đẹp ra Tháp Bitexco và đường chân trời thành phố về đêm, ánh sáng nội thất ấm áp."
+      ],
+      "Văn hoá & Tâm linh": [
+        "Một nhà thờ họ truyền thống của Việt Nam với các tác phẩm điêu khắc gỗ tối màu tinh xảo, mái ngói cong duyên dáng và sân đá, đặt trong một ngôi làng yên tĩnh, không khí trang nghiêm và tôn kính.",
+        "Một ngôi chùa Phật giáo cổ kính nằm ẩn mình trong một khu rừng trên núi, với những bức tường đá phủ rêu, mái nhiều tầng, và khói hương lơ lửng trong không khí, không khí tâm linh và huyền bí.",
+        "Đình làng của một làng quê Bắc Bộ, với những cột gỗ lim đồ sộ, một sân rộng để tổ chức lễ hội, và những hình chạm khắc rồng tinh xảo trên vì kèo mái, ngày lễ hội tươi sáng.",
+        "Kiến trúc thanh tịnh và đối xứng của một lăng tẩm hoàng gia triều Nguyễn gần Huế, với các tượng quan lại bằng đá, hồ sen và cây thông, phản chiếu trên mặt nước, ngày u ám, không khí lịch sử.",
+        "Một thiền viện Zen hiện đại tối giản, sử dụng bê tông thô, các yếu tố mặt nước và tre, được thiết kế cho thiền định và sự yên tĩnh, ánh sáng khuếch tán mềm mại xuyên qua các khe hở."
+      ],
+      "Nghỉ dưỡng & Giải trí": [
+        "Một khu nghỉ dưỡng sang trọng với các bungalow trên mặt nước trên một hồ nước thanh bình ở Hòa Bình, được bao quanh bởi các núi đá vôi, sàn kính để nhìn thấy nước bên dưới, hoàng hôn với đèn lồng được thắp sáng.",
+        "Một homestay mộc mạc, ấm cúng làm bằng gỗ và tre ở Sapa, có sân hiên ngoài trời nhìn ra những lớp núi mờ sương và ruộng bậc thang, mọi người đang thưởng thức cà phê vào buổi sáng.",
+        "Một khu nghỉ dưỡng ven biển thân thiện với môi trường ở Phú Quốc với các biệt thự mái tranh, hồ bơi vô cực hòa vào biển xanh ngọc, và những hàng dừa đung đưa, ngày nắng đẹp, siêu thực.",
+        "Một khách sạn boutique ở Phố cổ Hội An, được chuyển đổi từ một ngôi nhà buôn truyền thống, với sân trong trung tâm, tường vàng và những chiếc đèn lồng đầy màu sắc phát sáng vào ban đêm.",
+        "Một khu nghỉ dưỡng chăm sóc sức khỏe ẩn mình trong một rừng dừa ở Đồng bằng sông Cửu Long, với các con kênh để đi lại bằng thuyền, các gian tập yoga ngoài trời, và các công trình làm từ vật liệu địa phương.",
+        "Một khách sạn ấn tượng được xây dựng trên vách đá ở Hà Giang, với các phòng vươn ra ngoài mang lại tầm nhìn ngoạn mục ra hẻm vực sông Nho Quế, diễn họa kiến trúc.",
+        "Lều glamping cao cấp trong một công viên quốc gia như Cát Tiên, có nội thất sang trọng, sàn gỗ riêng, và kết nối với khu rừng xung quanh, ảnh chụp ban đêm với lửa trại.",
+        "Một ý tưởng cho một khách sạn nổi hiện đại, tối giản ở Vịnh Hạ Long, với các cấu trúc trắng bóng bẩy và cửa sổ kính lớn phản chiếu làn nước màu ngọc bích và các núi đá vôi.",
+        "Một khu phức hợp spa nhiệt đới ngoài trời trong một khu nghỉ dưỡng, với các sala massage được bao quanh bởi các hồ nước cảnh quan, lối đi bằng đá, và thảm thực vật tươi tốt, tạo cảm giác thư giãn tuyệt đối.",
+        "Một nhà nghỉ sinh thái sâu trong rừng rậm Phong Nha-Kẻ Bàng, được xây dựng bằng vật liệu bền vững, nâng trên cột, và được thiết kế để giảm thiểu tác động môi trường, ánh nắng dịu nhẹ xuyên qua tán lá."
+      ],
+      "Cảnh quan & Đô thị": [
+        "Những thửa ruộng bậc thang rộng lớn trong mùa lúa chín vàng ở Mù Cang Chải, với người dân tộc H'Mông đang làm việc, ánh sáng buổi chiều dịu nhẹ tạo ra những bóng dài, ảnh góc rộng.",
+        "Phố cổ Hội An về đêm, sông Thu Bồn đầy những chiếc đèn lồng giấy thắp nến, những ngôi nhà buôn màu vàng phản chiếu trên mặt nước, huyền ảo và sống động.",
+        "Con 'phố đường tàu' nổi tiếng ở Hà Nội, với một đoàn tàu đi qua rất gần các ngôi nhà và quán cà phê, mọi người nhanh chóng di chuyển đồ đạc, cảnh tượng năng động và hỗn loạn.",
+        "Một chiếc thuyền buồm gỗ truyền thống đang đi trên làn nước màu ngọc bích của Vịnh Hạ Long, được bao quanh bởi hàng ngàn núi đá vôi và đảo nhỏ chìm trong sương, ảnh chụp từ trên cao đậm chất điện ảnh.",
+        "Một khu chợ nổi nhộn nhịp ở Cần Thơ lúc bình minh, với hàng chục chiếc thuyền nhỏ chở đầy trái cây và rau quả đầy màu sắc, mọi người đang trao đổi hàng hóa trên mặt nước.",
+        "Một bức ảnh phơi sáng dài từ góc cao của một ngã tư lớn ở Thành phố Hồ Chí Minh vào giờ cao điểm, cho thấy một dòng sông vệt sáng từ đèn pha và đèn hậu xe máy.",
+        "Thác Bản Giốc hùng vĩ ở biên giới với Trung Quốc, với những dòng nước mạnh mẽ đổ xuống nhiều tầng vào một hồ nước màu ngọc lam, xung quanh là cây cối xanh tươi.",
+        "Những đồi cát đỏ và trắng siêu thực của Mũi Né lúc bình minh, với những sườn cát sắc nét do gió tạo hình và những bóng dài tạo nên một cảnh quan giống như sa mạc.",
+        "Lối vào Hoàng thành Huế (Đại Nội), với cột cờ đồ sộ, hào nước cổ và những cánh cổng uy nghi, không khí lịch sử và trang trọng.",
+        "Một chiếc thuyền tam bản nhỏ chèo nhẹ nhàng dọc theo sông Ngô Đồng ở Tam Cốc, Ninh Bình, đi qua những cánh đồng lúa xanh mướt và những núi đá vôi cao chót vót.",
+        "Một khu chung cư cũ mang tính biểu tượng ở Sài Gòn hoặc Hà Nội, với mặt tiền đã cũ, vô số dàn nóng điều hòa, và một màn trình diễn hỗn loạn nhưng đầy sức sống của cuộc sống hàng ngày trên ban công.",
+        "Làng hương Quảng Phú Cầu gần Hà Nội, với hàng ngàn que hương màu đỏ và hồng rực rỡ đang phơi nắng, được sắp xếp thành những bó khổng lồ, ảnh chụp từ trên không cho thấy các hoa văn.",
+        "Ngũ Hành Sơn ở Đà Nẵng, một cụm năm ngọn đồi đá vôi và cẩm thạch với những hang động, hốc đá và các khu thánh địa Phật giáo ẩn mình, nhìn ra biển.",
+        "Làn nước trong vắt, nông của Bãi Sao ở Phú Quốc, với vô số sao biển đỏ có thể nhìn thấy trên cát trắng dưới làn nước màu ngọc lam.",
+        "Những vườn hoa đầy màu sắc và được chăm chút tỉ mỉ của Đà Lạt, với vô số loại hoa đang nở rộ, không khí ôn hòa và lãng mạn."
+      ],
+      "Thương mại & Công cộng": [
+        "Một quán cà phê phong cách công nghiệp trong một con hẻm Sài Gòn, với tường gạch thô, nội thất thép, cây xanh trong nhà tươi tốt, và thiết bị pha cà phê đặc sản, đầy ắp các bạn trẻ.",
+        "Một khu chợ truyền thống trong nhà sôi động như Đồng Xuân hoặc Bến Thành, đông đúc người qua lại, các quầy hàng tràn ngập hàng hóa, thực phẩm và vải vóc, đầy cảm giác và năng lượng.",
+        "Một quán ăn vỉa hè cổ điển của Việt Nam vào ban đêm, phục vụ phở hoặc bánh mì từ một chiếc xe đẩy nhỏ, với những chiếc ghế nhựa trên vỉa hè, được chiếu sáng bởi một bóng đèn duy nhất, không khí chân thực.",
+        "Một phòng trưng bày nghệ thuật đương đại ở Hà Nội, với tường trắng, sàn bê tông đánh bóng, và đèn rọi chiếu sáng những bức tranh trừu tượng lớn của một nghệ sĩ Việt Nam.",
+        "Một tòa nhà đại học mới, bền vững ở Việt Nam, có mái nhà xanh, tấm pin mặt trời, và không gian hợp tác ngoài trời, được thiết kế bởi Vo Trong Nghia Architects.",
+        "Một quán cà phê sách nhiều tầng, với giá sách từ sàn đến trần, các góc đọc sách ấm cúng, và hương thơm nồng nàn của cà phê, một không khí yên tĩnh và trí tuệ.",
+        "Sân khấu của một nhà hát múa rối nước truyền thống của Việt Nam, với những con rối gỗ đầy màu sắc diễn lại các truyền thuyết trên một hồ nước, đi kèm với âm nhạc truyền thống trực tiếp.",
+        "Một cửa hàng thời trang cao cấp ở Quận 1, Thành phố Hồ Chí Minh, có thiết kế tối giản, các quầy trưng bày 'Áo Dài' và quần áo hiện đại một cách thanh lịch, không gian sang trọng.",
+        "Một không gian làm việc chung năng động dành cho các công ty khởi nghiệp công nghệ, với bố cục mở, các bức tranh tường đầy màu sắc, phòng họp tường kính, và một năng lượng thoải mái, hợp tác.",
+        "Một quán bar sân thượng sành điệu ở Sài Gòn với tầm nhìn toàn cảnh ra đường chân trời thành phố lấp lánh về đêm, hồ bơi vô cực, nội thất phòng chờ hiện đại, và mọi người đang thưởng thức cocktail."
+      ]
+    }
+  }
+}

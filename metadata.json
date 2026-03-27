@@ -1,0 +1,9 @@
+{
+  "name": "Remix: DMP. AI Concept Studio Pro V3.1",
+  "description": "Version 3.0 featuring the revolutionary AI Copilot. This world-class platform integrates a context-aware AI assistant that can see your workspace and automate tasks. Create stunning architectural visualizations, perform advanced photo manipulation, generate video, and conduct site analysis with an intelligent partner that streamlines your entire creative workflow.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera",
+    "geolocation"
+  ]
+}
